@@ -17,13 +17,15 @@ brew install <formula>
 
 This tap ships the following formulas. They are not all PyPI virtualenvs:
 
-- `streamxl` — streaming XLSX reader (arm64-only PyPI wheel, Python virtualenv)
+- `pystreamxl` — PyStreamXL streaming XLSX reader (PyPI wheels, arm64 and Intel; was `streamxl`)
 - `clusteraudiencekit` — audience segmentation engine (arm64-only PyPI wheel, Python virtualenv)
-- `pyhound` — RAG/LLM retrieval diagnostics (arm64-only PyPI wheel, Python virtualenv)
+- `pyvectorhound` — PyVectorHound RAG retrieval diagnostics (PyPI wheel, arm64; was `pyhound`)
 - `tinybridge`, `tinybridged`, `tinybridge-vmhost` — TinyBridge CLI, daemon, and VM host (prebuilt release tarballs)
 
-The Rust-backed formulas (`streamxl`, `clusteraudiencekit`, `pyhound`) publish
-arm64-only wheels and refuse to install on Intel Macs. The TinyBridge formulas
+`pystreamxl` and `pyvectorhound` install the current PyPI release and its
+dependencies with pip; `brew upgrade` moves `streamxl` and `pyhound` installs to
+them (`formula_renames.json`). `clusteraudiencekit` still pins an arm64-only
+wheel and refuses to install on Intel Macs. The TinyBridge formulas
 (`tinybridge`, `tinybridged`, `tinybridge-vmhost`) are also arm64-only as of
 v0.6.1, which is why they carry the same arm guard.
 
