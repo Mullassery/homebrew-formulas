@@ -1,7 +1,7 @@
 class Pyhound < Formula
   include Language::Python::Virtualenv
   desc "Rust retrieval diagnostics engine for Python"
-  homepage "https://github.com/Mullassery/PyHound"
+  homepage "https://github.com/Mullassery/PyVectorHound"
   license "MIT"
   version "0.1.0"
   # Published on PyPI as 'pyhound-core' (the bare 'pyhound' name is taken by an

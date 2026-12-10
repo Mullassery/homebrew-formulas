@@ -1,6 +1,6 @@
 # Production Readiness Assessment: homebrew-formulas
 
-**Repository:** /Users/georgimullassery/Desktop/Projects/homebrew-formulas
+**Repository:** https://github.com/Mullassery/homebrew-formulas
 **Assessment Date:** 2026-10-27T06:21:12Z
 **Assessment Type:** Read-only audit (no source code modifications)
 

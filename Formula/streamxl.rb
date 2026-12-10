@@ -1,7 +1,7 @@
 class Streamxl < Formula
   include Language::Python::Virtualenv
   desc "High-performance streaming XLSX reader for Python, powered by Rust"
-  homepage "https://github.com/Mullassery/streamXL"
+  homepage "https://github.com/Mullassery/PyStreamXL"
   license "MIT"
   version "0.4.0"
   # cp313 wheel — requires Python 3.13. Library only (no console script).

@@ -1,7 +1,7 @@
 class Clusteraudiencekit < Formula
   include Language::Python::Virtualenv
   desc "High-performance audience segmentation engine with Python bindings"
-  homepage "https://github.com/Mullassery/clusteraudiencekit"
+  homepage "https://github.com/Mullassery/ClusterAudienceKit"
   license "MIT"
   version "0.1.0"
   # cp313 wheel — requires Python 3.13. Library only (no console script).

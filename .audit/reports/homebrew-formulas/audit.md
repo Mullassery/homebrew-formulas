@@ -1,7 +1,7 @@
 # Audit Report: homebrew-formulas
 
 **Audit Date:** 2026-10-27  
-**Repository:** `/Users/georgimullassery/Desktop/Projects/homebrew-formulas`  
+**Repository:** `https://github.com/Mullassery/homebrew-formulas`  
 **Commit:** `defdd71197e2ac83179cd13f06192a18a5c15e7e` (2026-10-25)  
 **Audit Type:** Read-only systems design audit  
 **Scope:** Six formulas, tap documentation, repository automation, and published artifact metadata. Formula installation was not executed; `brew style` and Ruby syntax checks were run.
