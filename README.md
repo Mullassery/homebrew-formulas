@@ -1,5 +1,14 @@
 # homebrew-formulas
 
+<!-- badges:start -->
+[![License](https://img.shields.io/badge/license-proprietary-blue)](https://github.com/Mullassery/homebrew-formulas/blob/main/LICENSE)
+
+[![GitHub Stars](https://img.shields.io/github/stars/Mullassery/homebrew-formulas?style=social)](https://github.com/Mullassery/homebrew-formulas/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Mullassery/homebrew-formulas?style=social)](https://github.com/Mullassery/homebrew-formulas/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/Mullassery/homebrew-formulas)](https://github.com/Mullassery/homebrew-formulas/commits/main)
+[![Open Issues](https://img.shields.io/github/issues/Mullassery/homebrew-formulas)](https://github.com/Mullassery/homebrew-formulas/issues)
+<!-- badges:end -->
+
 Legacy, deprecated combined Homebrew tap for Georgi Mullassery's open-source
 tools. It has been superseded by two maintained partial taps:
 
